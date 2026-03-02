@@ -1,21 +1,9 @@
-# RentEase – Furniture & Appliance Rental App
+# RentEase - Furniture & Appliances Rental App
 
-RentEase is a React-based web application that allows users to rent furniture and home appliances on a monthly basis.
+## 🌍 Live Demo
+https://rentease-react-app.vercel.app
 
-## 🚀 Project Overview
-
-This project was developed during my Frontend Development Internship to demonstrate practical implementation of React concepts including routing, state management, cart logic, and local storage persistence.
-
-## 🛠 Tech Stack
-
-- React JS
-- React Router DOM
-- JavaScript (ES6+)
-- CSS (Inline Styling)
-- LocalStorage
-
-## ✨ Features
-
+## 🚀 Features
 - Dynamic product listing
 - Category-based filtering
 - Product details page
@@ -23,9 +11,17 @@ This project was developed during my Frontend Development Internship to demonstr
 - Quantity management
 - Remove from Cart
 - Cart total calculation
-- Cart data persistence using LocalStorage
+- Cart persistence using LocalStorage
 - Responsive layout
-- Hero section landing page
+- Hero landing section
 - Clean UI with reusable components
 
-## 📂 Folder Structure
+## 🛠 Tech Stack
+- React.js
+- React Router
+- CSS
+- LocalStorage
+- Vercel (Deployment)
+
+## 👩‍💻 Internship Project
+This project was developed during my Frontend Internship.
